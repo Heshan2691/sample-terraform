@@ -12,3 +12,6 @@ locals {
     Repository  = "sample-terraform"
   }
 }
+
+
+# Hello world
